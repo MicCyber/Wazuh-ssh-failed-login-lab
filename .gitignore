@@ -1,0 +1,19 @@
+# Virtual machines and disk images
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+
+# Secrets and raw evidence that may contain them
+*.key
+*.pem
+.env
+*.pcap
+*.pcapng
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

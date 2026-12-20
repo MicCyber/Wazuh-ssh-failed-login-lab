@@ -1,0 +1,14 @@
+<!--
+  Reference configuration, not an export from the lab VM.
+  Add this block to /var/ossec/etc/ossec.conf on the Wazuh server (10.0.2.5),
+  then run: sudo systemctl restart wazuh-manager
+-->
+<ossec_config>
+  <remote>
+    <connection>syslog</connection>
+    <port>514</port>
+    <protocol>udp</protocol>
+    <allowed-ips>10.0.2.4</allowed-ips>
+    <local_ip>10.0.2.5</local_ip>
+  </remote>
+</ossec_config>
